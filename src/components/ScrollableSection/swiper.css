@@ -1,0 +1,35 @@
+.swiper-button-prev {
+  height: 100%;
+  color: white;
+  width: 58px;
+  left: 0;
+}
+
+.swiper-button-next {
+  height: 100%;
+  color: white;
+  width: 58px;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.swiper-horizontal .swiper-button-next,
+.swiper-horizontal .swiper-button-prev {
+  top: 22px;
+}
+
+.swiper-horizontal .swiper-button-next {
+  right: 0;
+}
+
+.swiper-horizontal .swiper-button-prev {
+  left: 0;
+}
+
+.swiper-button-prev > svg,
+.swiper-button-next > svg {
+  width: 20px;
+}

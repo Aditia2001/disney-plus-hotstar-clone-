@@ -1,0 +1,52 @@
+.container {
+  height: 50vw;
+  position: relative;
+  width: 50%;
+  max-width: 500px;
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  margin-bottom: 32px;
+}
+
+.title {
+  color: white;
+  font-size: 48px;
+}
+
+.section {
+  margin-top: 16px;
+  display: flex;
+}
+
+.section1 span {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.section1 i {
+  margin: 0 8px;
+  color: white;
+  font-size: 14px;
+}
+
+.section2 p {
+  font-size: 14px;
+  margin: 0;
+  color: white;
+  line-height: 20px;
+}
+
+.section3 {
+  display: flex;
+  align-items: center;
+}
+.section3 span {
+  margin: 0 8px;
+  color: white;
+}
+.section3 b {
+  font-size: 14px;
+  color: white;
+}

@@ -1,0 +1,19 @@
+.seasonTitle {
+  color: white;
+}
+
+.tabSection {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.tabSection > span {
+  color: #9a9a9ad6;
+  margin-right: 18px;
+  cursor: pointer;
+}
+
+.tabSection > span:hover,
+.tabSection > span[data-active="true"] {
+  color: white;
+}

@@ -1,0 +1,57 @@
+.container {
+  width: 100%;
+  padding: 10px;
+  position: relative;
+}
+
+.content {
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.poster {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.detail {
+  border-radius: 8px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  height: 80%;
+  overflow: hidden;
+  background-color: #16181f;
+  color: white;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 100ms linear, width 100ms linear, height 100ms linear;
+}
+
+.detailWrapper {
+  padding: 6px 16px;
+  height: 60%;
+}
+
+.detailWrapper p {
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* batasi jumlah line */
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+.container:hover .detail {
+  opacity: 1;
+  width: 105%;
+  height: 108%;
+  cursor: pointer;
+}

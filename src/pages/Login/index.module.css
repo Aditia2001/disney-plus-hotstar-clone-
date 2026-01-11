@@ -1,0 +1,54 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+.formWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.formWrapper > input {
+  width: 100%;
+  height: 50px;
+  font-size: 14px;
+  background-color: #f5f5f5;
+  outline: none;
+  border: none;
+  display: block;
+  margin: 8px 0;
+  border-radius: 8px;
+  padding: 0 10px;
+}
+
+.formWrapper > button {
+  width: 100%;
+  margin: 8px 0;
+  height: 50px;
+  font-size: 16px;
+  background-color: rgba(245, 245, 245, 0.3);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formWrapper > button :hover {
+  background-color: rgba(245, 245, 245, 0.6);
+}
+
+.errorText {
+  color: red;
+}
+
+.signupText {
+  text-align: center;
+  color: white;
+}
